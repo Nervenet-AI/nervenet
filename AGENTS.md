@@ -30,8 +30,9 @@ and its source is private. Everything here is read by users, so write for them.
   `.git/info/exclude`.
 
 ## Rules for what is written here
-- Never name other AI agents or assistants (model providers such as OpenAI or Anthropic are fine), never name the
-  libraries the app is built on, and never describe internals ("backend", "server").
+- Never name other AI agents or assistants (model providers such as OpenAI or Anthropic are fine; Antigravity is
+  named where its own feature is described, since 1.0.8), never name the libraries the app is built on, and never
+  describe internals ("backend", "server").
 - Every claim must match the app. Say what is untested, for example a platform with little testing.
 - Never ask people for keys, passwords or private files in issues: issues are public.
 - **Free only:** the owner pays for nothing but the domain.
