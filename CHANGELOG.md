@@ -3,6 +3,37 @@
 All notable changes to Nervenet are listed here, newest first. Version numbers follow
 [Semantic Versioning](https://semver.org/). Dates are written as YYYY-MM-DD.
 
+## [1.0.8] - 2026-12-04
+
+Use Google's models on your Antigravity plan: add the Google Antigravity provider, sign in with Google and pick a model.
+
+- **Google Antigravity (your plan) is a provider now.** Providers › Add provider › Google Antigravity. Nervenet gets
+  Antigravity from Google for you (checked against Google's own checksum), you sign in with your Google account, and
+  your plan's models appear in the model menus like any other model. Chats on them count toward your Antigravity plan;
+  Nervenet charges nothing.
+- **You sign in with Google, and Nervenet never sees the sign-in.** "Sign in with Google" opens Google's own sign-in
+  page. The sign-in stays with Antigravity on your computer.
+- **How it works, and why.** Since the start of December Google lets other apps use an Antigravity plan, but only with
+  Antigravity's own agent doing the work. Using the sign-in directly as a model is still forbidden, and breaking that
+  can get an account's Antigravity access suspended. So in a chat on one of these models that agent does the work
+  inside Nervenet's window, under Nervenet's name and with your custom instructions.
+- **Nervenet's tools.** Nervenet hands that agent its own tools (files, commands, the browser, your connectors), with
+  the usual cards and approvals. Some accounts don't accept tools from other apps (an organisation can switch that off
+  for its people). There the agent works with its own tools: without asking it may change files in the chat's folder
+  and run commands that only read, and for everything else you switch the chat to Allow All and Bypass.
+- **From other chats too.** Optional and off by default: a chat on another model can hand a task to Google's agent and
+  get its report back. In Manual mode you approve each one.
+
+Good to know: such a chat has no compaction (the agent keeps its own context), Auto mode asks you as Manual does, and
+Settings › Privacy can't hide details from it. What you write goes to Google under Antigravity's terms.
+
+Your chats, settings and keys are not changed by this update.
+
+Tested with the real Antigravity on one Windows computer: the sign-in status, the model list and real chats (an edit,
+a command, a follow-up). Not tested yet: Nervenet's own tools with the real Antigravity (the test account doesn't
+accept tools from other apps, so that part was only checked against a stand-in), the automatic install, the sign-in
+window on a fresh computer, and macOS and Linux computers. If something doesn't work, please use Report a problem.
+
 ## [1.0.7] - 2026-11-27
 
 The agent waits less between its steps, and the browser no longer stalls when Nervenet's window is out of sight.
